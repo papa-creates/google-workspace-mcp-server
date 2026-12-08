@@ -1,0 +1,15 @@
+# Dependabot: security fixes only, grouped into one weekly PR (minor and patch).
+# Routine version-update PRs are off (open-pull-requests-limit: 0) per fleet standard.
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+      day: monday
+    open-pull-requests-limit: 0
+    groups:
+      security-minor-patch:
+        applies-to: security-updates
+        patterns: ["*"]
+        update-types: [minor, patch]
